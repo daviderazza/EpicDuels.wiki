@@ -5,7 +5,7 @@ In questa wiki ti spiegherò come fare i primi passi nel plugin, come settarlo e
 **Indice:**
 * [Home Page](https://github.com/daviderazza/EpicDuels/wiki)
 * [Installazione del Plugin](https://github.com/daviderazza/EpicDuels/wiki/Installazione-del-Plugin)
-* [Funzionamento del Plugin](#)
+* [Funzionamento del Plugin](https://github.com/daviderazza/EpicDuels/wiki/Funzionamento-del-PLugin)
 * [Comandi](#)
   * [Comandi da Amministratore](#)
   * [Comandi per i Player](#)
