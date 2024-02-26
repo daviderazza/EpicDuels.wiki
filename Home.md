@@ -6,7 +6,7 @@ In questa wiki ti spiegherò come fare i primi passi nel plugin, come settarlo e
 
 **Indice:**
 * [Home Page](#home-page)
-* [Installazione del Plugin](#)
+* [Installazione del Plugin](#installazione-del-plugin)
 * [Funzionamento del Plugin](#)
 * [Comandi](#)
   * [Comandi da Amministratore](#)
