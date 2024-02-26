@@ -1,3 +1,5 @@
+# Installazione del Plugin
+
 Per installare il plugin dovrai seguire 3 steps:
 
 1. Scarica l'**ultima versione stabile del plugin** (ti basta solo il file `.jar`)
