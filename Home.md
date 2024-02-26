@@ -1,11 +1,9 @@
-# Home Page
-
 **Benvenuto nella wiki di EpicDuels! L'obbiettivo di questo plugin è quello di rendere i duelli tra i player molto più semplici integrandoli in modalità più grandi**
 
 In questa wiki ti spiegherò come fare i primi passi nel plugin, come settarlo e come usarlo. **Per qualsiasi domanda o richiesta di aiuto non esitare a contattarmi su [Discord](https://discordapp.com/users/713768751815983115)**
 
 **Indice:**
-* [Home Page](#home-page)
+* [Home Page](#home)
 * [Installazione del Plugin](https://github.com/daviderazza/EpicDuels/wiki/Installazione-del-Plugin)
 * [Funzionamento del Plugin](#)
 * [Comandi](#)
