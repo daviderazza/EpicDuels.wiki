@@ -10,6 +10,6 @@ In questa wiki ti spiegherò come fare i primi passi nel plugin, come settarlo e
   * [Ranks](https://github.com/daviderazza/EpicDuels/wiki/Funzionamento-del-PLugin#ranks)
   * [Arene](https://github.com/daviderazza/EpicDuels/wiki/Funzionamento-del-PLugin#arene)
 * [Comandi](#)
-  * [Comandi da Amministratore](#)
-  * [Comandi per i Player](#)
+  * [Comandi per i PLayer](#https://github.com/daviderazza/EpicDuels/wiki/Comandi#comandi-per-i-player)
+  * [Comandi per gli Amministratori](https://github.com/daviderazza/EpicDuels/wiki/Comandi#comandi-per-gli-amministratori)
 * [Info sul Plugin](#)
