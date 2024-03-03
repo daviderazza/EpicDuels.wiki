@@ -4,7 +4,7 @@
 * EpicDuels è e sarà sempre gratuito, tuttavia se vuoi che io midifichi il codice del plugin per creare un'espanzione ti invito a conttattarmi su [Discord](#) visto che, in quel caso, non sarà gratis
 
 2. **L'assistenza è gratis?**
-* Si, l'assistenza al plugin è gratis. Per richiederla ti basta contattarmi sul Discord
+* Si, l'assistenza al plugin è gratis. Per richiederla ti basta contattarmi sul [Discord](#)
 
 3. **Il plugin è compatibile con Multiverse e in generale con più mondi?**
 * Si, il plugin è completamente compatibile con più mondi dove mettere le arene
