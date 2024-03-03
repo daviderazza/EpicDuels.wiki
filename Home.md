@@ -13,3 +13,4 @@ In questa wiki ti spiegherò come fare i primi passi nel plugin, come settarlo e
   * [Comandi per i Player](https://github.com/daviderazza/EpicDuels/wiki/Comandi#comandi-per-i-player)
   * [Comandi per gli Amministratori](https://github.com/daviderazza/EpicDuels/wiki/Comandi#comandi-per-gli-amministratori)
 * [Info sul Plugin](https://github.com/daviderazza/EpicDuels/wiki/Info-sul-Plugin)
+* [Q&A](#)
