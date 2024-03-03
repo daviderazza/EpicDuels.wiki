@@ -11,10 +11,10 @@
 | ~~`epicduels.spect`~~ | ~~`/spect`~~  | Disabilitato (verrà riattivato nella prossima versione) |
 
 # Comandi per gli Amministratori
-| Permesso               | Comando       | Funzione                                                                              |
-| ---------------------- |:-------------:| -------------------------------------------------------------------------------------:|
-| `epicduels.setrank`    | `/setrank`    | Per settarsi il Rank (più avanti si potranno settare anche i Rank degli altri player) |
-| `epicduels.arena`      | `/arena`      | Comando per imposta l'arena dove verranno tippati i player in duello                  |
-| `epicduels.stats`      | `/edstats <player>`    | Comando per vedere le statistiche di un altro player                         |
-| ~~`epicduels.stand`~~  | ~~`/stands`~~ | Disabilitato (verrà riattivato nella prossima versione)                               |
-| `epicduels.admin`      | `/epicduels <debug/info/wiki>`  | Comandi basici da amministratore                                    |
+| Permesso               | Comando                         | Funzione                                                                              |
+| ---------------------- |:-------------------------------:| -------------------------------------------------------------------------------------:|
+| `epicduels.setrank`    | `/setrank`                      | Per settarsi il Rank (più avanti si potranno settare anche i Rank degli altri player) |
+| `epicduels.arena`      | `/arena`                        | Comando per imposta l'arena dove verranno tippati i player in duello                  |
+| `epicduels.stats`      | `/edstats <player>`             | Comando per vedere le statistiche di un altro player                                  |
+| ~~`epicduels.stand`~~  | ~~`/stands`~~                   | Disabilitato (verrà riattivato nella prossima versione)                               |
+| `epicduels.admin`      | `/epicduels <debug/info/wiki>`  | Comandi basici da amministratore                                                      |
