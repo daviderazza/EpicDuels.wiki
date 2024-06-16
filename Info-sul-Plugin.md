@@ -8,3 +8,5 @@
 * Dependecies: [Vault](https://www.spigotmc.org/resources/vault.34315/), [EssentialX](https://www.spigotmc.org/resources/essentialsx.9089/) (o qualsiasi _Economy Plugin_)
 * Versione di Minecraft Nativa: `1.20`
 * Versioni di Minecraft (Java Edition) Testate: `1.20 - 1.20.6`
+
+**Attenzione:** sto lavorando alla compatibilità con la versione `1.21`
